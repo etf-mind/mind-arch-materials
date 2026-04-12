@@ -1,0 +1,3 @@
+-std=c++17
+-I/usr/share/verilator/include
+-Iobj_dir
